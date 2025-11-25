@@ -172,4 +172,35 @@
     body {
         @apply bg-background text-foreground;
     }
+
+    h1,
+    h2,
+    h3 {
+        @apply font-medium;
+    }
+
+    h1 {
+        @apply text-3xl lg:text-4xl;
+    }
+
+    h2 {
+        @apply text-2xl lg:text-3xl;
+    }
+
+    p {
+        @apply font-light;
+    }
+}
+
+@utility container {
+    @apply mx-auto max-w-[95%] md:max-w-[80%] lg:max-w-[70%];
+}
+
+@layer components {
+
+    /* AUTH STYLES */
+    .login__form {
+        @apply flex flex-col gap-6;
+
+    }
 }
